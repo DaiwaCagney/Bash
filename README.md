@@ -29,27 +29,31 @@
 
 `netstat -rn` - Displays routing tables
 
-`service firewalld status`
-
-`firewall-cmd --list-all` - Check Firewall Rules
-
-`firewall-cmd --list-all-zones`
-
-`firewall-cmd --get-active-zones`
-
-`firewall-cmd --reload`
-
-`service ufw status`
-
 `netstat -rnv` - Gateway
 
 `systemctl status iptables.service`
 
-`systemctl status firewalld`
+`service ufw status`
 
-`systemctl stop firewalld`
-
-`systemctl disable firewalld`
+### Firewalld
+- `service firewalld status`
+- `firewall-cmd --list-all` - Check Firewall Rules
+- `firewall-cmd --list-all-zones`
+- `firewall-cmd --get-active-zones`
+- `firewall-cmd --reload`
+- `systemctl status firewalld`
+- `systemctl stop firewalld`
+- `systemctl disable firewalld`
+- `firewall-cmd --get-policies`
+- `firewall-cmd --info-policy=<policy name>`
+- `firewall-cmd --permanent --new-policy <policy name>`
+- `firewall-cmd --permanent --policy <policy name> --add-ingress-zone <zone>`
+- `firewall-cmd --permanent --policy <policy name> --add-egress-zone public`
+- `firewall-cmd --permanent --policy <policy name> --set-target ACCEPT`
+- `firewall-cmd --permanent --new-service=<service>`
+- `firewall-cmd --permanent --service=<service> --add-port=<port>/tcp`
+- `firewall-cmd --permanent --info-service=<service>`
+- `firewall-cmd --permanent --zone=public --add-rich-rule='rule family="ipv4" source address="<IP>" service name="<service>" accept'`
 
 ---
 
