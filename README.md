@@ -292,6 +292,8 @@ fi
 
 `tcpdump -A` check the payload
 
+`echo "This is a test UDP packet" > /dev/udp/158.132.83.20/514` UDP transfer
+
 ---
 
 ## Notes
