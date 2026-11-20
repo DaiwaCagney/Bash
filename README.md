@@ -290,9 +290,11 @@ fi
 
 `nohup myscript.sh >myscript.log 2>&1 </dev/null &` - </dev/null 🡪 don't expect input
 
-`tcpdump -A` check the payload
+`tcpdump -A` - check the payload
 
-`echo "This is a test UDP packet" > /dev/udp/158.132.83.20/514` UDP transfer
+`echo "This is a test UDP packet" > /dev/udp/158.132.83.20/514` - UDP transfer
+
+`df -Th` - shows mounted filesystem with type and space
 
 ---
 
