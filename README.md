@@ -120,6 +120,8 @@ fi
 
 `crontab -l `
 
+`anacron` - not always on machine
+
 ---
 
 ## View File
