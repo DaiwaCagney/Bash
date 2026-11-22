@@ -296,6 +296,8 @@ fi
 
 `df -Th` - shows mounted filesystem with type and space
 
+`top -b -n 1 | head -3`
+
 ---
 
 ## Notes
