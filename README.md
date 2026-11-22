@@ -191,6 +191,8 @@ fi
 
 `sudo systemctl list-unit-files --type=service --state=enabled` # List all active services
 
+`pstree`
+
 ---
 
 ## SSH
