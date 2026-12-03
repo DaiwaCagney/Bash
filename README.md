@@ -285,6 +285,52 @@ fi
 
 ---
 
+## Text Edit
+`sed`
+
+`echo "I hate you" | sed s/hate/love/`
+
+`sed -e command <filename>` - allows you to specify multiple editing commands simultaneously at the command line
+
+`sed s/pattern/replace_string/ file` - Substitute first string occurrence in every line
+
+`sed s/pattern/replace_string/g file` - Substitute all string occurrences in every line
+
+`sed 1,3s/pattern/replace_string/g file` - Substitute all string occurrences in a range of lines
+
+`sed -i s/pattern/replace_string/g file` - Save changes for string substitution in the same file
+
+`sed s/pattern/replace_string/g file1 > file2` - Use this instead of i
+
+```
+sed -e 's/01/JAN/' \
+    -e 's/02/FEB/' \
+    -e 's/03/MAR/' \
+    -e 's/04/APR/' \
+    -e 's/05/MAY/' \
+    -e 's/06/JUN/' \
+    -e 's/07/JUL/' \
+    -e 's/08/AUG/' \
+    -e 's/09/SEP/' \
+    -e 's/10/OCT/' \
+    -e 's/11/NOV/' \
+    -e 's/12/DEC/'
+```
+
+`awk`
+
+`awk ‘command’ file`
+
+`awk -f scriptfile file`
+
+`awk '{ print $0 }' /etc/passwd` - Print entire file
+
+`awk -F: '{ print $1 }' /etc/passwd` - Print first field (column) of every line, separated by a colon (-F specify particular field separator)
+
+`awk -F: '{ print $1 $7 }' /etc/passwd` -	Print first and seventh field of every line
+
+---
+
 ## Other
 `du -hs *` - estimate file space usage
 
