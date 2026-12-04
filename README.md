@@ -14,6 +14,12 @@
 ## Export Path
 `export PATH=$PATH:[Path to add]`
 
+`export VARIABLE=value`
+
+Edit `~/.bashrc` and add the line `export VARIABLE=value` - Add a variable permanently
+
+`source ~/.bashrc`
+
 ---
 
 ## Route / Firewall
