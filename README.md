@@ -329,6 +329,52 @@ sed -e 's/01/JAN/' \
 
 `awk -F: '{ print $1 $7 }' /etc/passwd` -	Print first and seventh field of every line
 
+`sort <filename>` - Sort the lines in the specified file, according to the characters at the beginning of each line
+
+`cat file1 file2 | sort` - Combine the two files, then sort the lines and display the output on the terminal
+
+`sort -r <filename>` - Sort the lines in reverse order
+
+`sort -k 3 <filename>` - Sort the lines by the 3rd field on each line instead of the beginning
+
+`sort -u file1 file2 > file3` = `sort file1 file2 | uniq > file3`
+
+`uniq -c filename` - count the number of duplicate entries
+
+`paste -d, file1 file2` - use a different delimiter
+
+`join file1 file2` - combine two files on a common field
+
+`split infile <Prefix>` - 
+
+`grep [pattern] <filename>` - Search for a pattern in a file and print all matching lines
+
+`grep -v [pattern] <filename>` - Print all lines that do not match the pattern
+
+`grep [0-9] <filename>` - Print the lines that contain the numbers 0 through 9
+
+`grep -C 3 [pattern] <filename>` - Print context of lines (specified number of lines above and below the pattern) for matching the pattern. Here, the number of lines is specified as 3
+
+`cat city | tr a-z A-Z` - translate all lower case characters to upper case in a file named city
+
+`tr '{}' '()' < inputfile > outputfile` - Translate braces into parenthesis
+
+`echo "This is for testing" | tr [:space:] '\t'` - Translate white-space to tabs
+
+`echo "This is for testing" | tr -s [:space:]` - Squeeze repetition of characters using -s
+
+`echo "the geek stuff" | tr -d 't'` - Delete specified characters using -d option
+
+`tr -cd [:print:] < file.txt` - Remove all non-printable character from a file
+
+`tr -s '\n' ' ' < file.txt` - Join all the lines in a file into a single line
+
+`ls -l | tee newfile` - one stream is displayed on the standard output and the other is saved to a file
+
+`wc` - -l Displays the number of lines -c Displays the number of bytes -w Displays the number of words
+
+`ls -l | cut -d" " -f3` - display the third column delimited by a blank space
+
 ---
 
 ## Other
