@@ -22,6 +22,19 @@ Edit `~/.bashrc` and add the line `export VARIABLE=value` - Add a variable perma
 
 ---
 
+## Network
+`ip addr show` - view the IP address
+
+`ip route show` - view the routing information
+
+`traceroute <address>` - inspect the route
+
+`ethtool` - Queries network interfaces and can also set various parameters such as the speed
+
+`dig` - Tests DNS workings
+
+---
+
 ## Route / Firewall
 `ip link` - MAC address
 
