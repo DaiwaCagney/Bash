@@ -112,6 +112,8 @@ if [ $? -ne 0 ]; then
 fi
 ```
 
+`echo $?` - view return value
+
 0 success, other error
 
 ---
