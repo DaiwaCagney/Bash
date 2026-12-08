@@ -116,6 +116,16 @@ fi
 
 0 success, other error
 
+`bash –x ./script_file` - debug mode
+
+```
+set -x    # turns on debugging
+...
+set +x    # turns off debugging
+```
+
+`./script_file 2> error.log`
+
 ---
 
 ## Job Control
