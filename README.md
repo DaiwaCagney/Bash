@@ -425,6 +425,16 @@ sed -e 's/01/JAN/' \
 
 `top -b -n 1 | head -3`
 
+`TEMP=$(mktemp /tmp/tempfile.XXXXXXXX)` - To create a temporary file
+
+`TEMPDIR=$(mktemp -d /tmp/tempdir.XXXXXXXX)` - To create a temporary directory
+
+`ls -lR /tmp > /dev/null` - Discarding output
+
+`ls -lR /tmp >& /dev/null` - Both stdout and stderr will be dumped
+
+`$RANDOM` - generate random numbers
+
 ---
 
 ## Notes
