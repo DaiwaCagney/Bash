@@ -419,6 +419,8 @@ sed -e 's/01/JAN/' \
 
 `tcpdump -A` - check the payload
 
+`tcpdump -i any -A 'src host 10.10.10.10` - all interfaces
+
 `echo "This is a test UDP packet" > /dev/udp/158.132.83.20/514` - UDP transfer
 
 `df -Th` - shows mounted filesystem with type and space
